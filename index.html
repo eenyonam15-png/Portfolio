@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0f1117">
     <title>Emmanuella | Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
@@ -32,7 +33,7 @@
 
         <main>
         <section id="home">
-            <img src="profile-pic.jpg" alt="Photo of Emmanuella" class="profile-pic">
+            <img src="profile-pic.jpg" alt="Photo of Emmanuella" class="profile-pic" width="200" height="200">
             <p class="hi">Hello, I'm</p>
             <h1>Emmanuella</h1>
             <p class="sub">I design and build clean, responsive websites and apps. Welcome to my portfolio.</p>
@@ -76,8 +77,8 @@
         <section id="contact">
             <h2>Get in <span>touch</span></h2>
             <form id="contact-form">
-                <input type="text" name="name" aria-label="Your name" placeholder="Your name" required>
-                <input type="email" name="email" aria-label="Your email" placeholder="Your email" required>
+                <input type="text" name="name" autocomplete="name" aria-label="Your name" placeholder="Your name" required>
+                <input type="email" name="email" autocomplete="email" aria-label="Your email" placeholder="Your email" required>
                 <textarea name="message" aria-label="Your message" rows="5" placeholder="Your message" required></textarea>
                 <button type="submit" class="btn">Send message</button>
             </form>
